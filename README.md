@@ -6,6 +6,10 @@ AI가 만든 HTML 슬라이드 데크를 헤드리스 Chromium으로 정확하�
   <img src="docs/screenshot.png" alt="UI screenshot" width="640">
 </p>
 
+<p align="center">
+  <a href="https://huggingface.co/spaces/x0te/html-to-pdf">🚀 라이브 데모 (Live Demo)</a>
+</p>
+
 ## 왜 만들었나
 
 Claude 아티팩트처럼 자산을 base64로 번들링해 JavaScript로 풀어내는 HTML 데크는 단순히 브라우저 "PDF로 인쇄" 기능으로 깔끔하게 안 나옵니다. 슬라이드 하나만 보이고 나머지는 숨겨져 있거나, 폰트/이미지가 깨지거나, 페이지 크기가 안 맞아요. 이 도구는 JS가 다 풀린 상태로 모든 슬라이드를 페이지 단위로 강제 배치한 뒤 PDF를 출력합니다.
@@ -36,7 +40,7 @@ Claude 아티팩트처럼 자산을 base64로 번들링해 JavaScript로 풀어�
 
 ```powershell
 # 1. 저장소 클론
-git clone https://github.com/<your-username>/html-to-pdf.git
+git clone https://github.com/x0te/html-to-pdf.git
 cd html-to-pdf
 
 # 2. 가상환경 + 의존성
@@ -104,7 +108,7 @@ Add new slide-container selectors in `SLIDE_SELECTORS` inside `converter.py`.
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/html-to-pdf.git
+git clone https://github.com/x0te/html-to-pdf.git
 cd html-to-pdf
 
 python -m venv .venv
